@@ -1,0 +1,48 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "dataset_name": "dair-ai/emotion",
+  "num_labels": 6,
+  "label_names": [
+    "sadness",
+    "joy",
+    "love",
+    "anger",
+    "fear",
+    "surprise"
+  ],
+  "learning_rate": 2e-05,
+  "batch_size": 16,
+  "epochs": 3,
+  "max_seq_length": 128,
+  "warmup_ratio": 0.1,
+  "weight_decay": 0.01,
+  "dropout": 0.1,
+  "seed": 42,
+  "loss": "cross_entropy",
+  "class_weights": false,
+  "augmentation": "none",
+  "optimizer": "adamw",
+  "scheduler": "linear",
+  "gradient_clip": 1.0,
+  "eval_strategy": "epoch",
+  "fp16": false,
+  "llm_backend": "anthropic",
+  "llm_model": "claude-sonnet-4-5",
+  "max_experiments": 5,
+  "baseline_models": [
+    "distilbert-base-uncased",
+    "roberta-base"
+  ],
+  "baseline_seeds": [
+    42,
+    123,
+    456
+  ],
+  "label_smoothing": 0.0,
+  "classifier_dropout": 0.1,
+  "gradient_accumulation_steps": 1,
+  "layerwise_lr_decay": 1.0,
+  "data_engine_enabled": false,
+  "data_engine_samples_per_class": 30,
+  "data_engine_verify_labels": false
+}
